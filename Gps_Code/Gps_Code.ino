@@ -6,7 +6,7 @@
 #include <SoftwareSerial.h>
 
 // The serial connection to the GPS module
-SoftwareSerial ss(7, 8);
+SoftwareSerial ss(16, 17);
 
 void setup() {
   Serial.begin(9600);
